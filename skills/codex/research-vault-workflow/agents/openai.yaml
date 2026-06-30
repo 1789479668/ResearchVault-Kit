@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Vault Workflow"
+  short_description: "Manage ResearchVault projects and notes"
+  default_prompt: "Use $research-vault-workflow to create or maintain a ResearchVault project, subproject, experiment note, or literature link."
