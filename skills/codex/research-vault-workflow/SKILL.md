@@ -71,11 +71,14 @@ For a new RawData, simulation, or processing run:
    - `type: simulation` for simulation or processing runs
    - `project_id`
    - `subprojects: [SPNN]` when applicable
+   - `status` and `sync_status`
    - `raw_path` under `S:\01_Projects\<project_slug>\01_raw_data\...`
    - `work_path` under `D:\01_ActiveProjects\<project_slug>\02_processed_data\...`
    - `script_path`, `result_path`, `figure_path`
 4. Keep the note batch-level. Do not list every small file.
-5. Use status vocabulary: `raw`, `usable`, `bad`, `final`, `archived`.
+5. Use status vocabulary: `raw`, `working`, `usable`, `bad`, `final`, `archived`.
+6. Use sync vocabulary: `s_only`, `d_working`, `needs_sync`, `synced`.
+7. Keep the sync checklist in the note and update it when results are validated or archived.
 
 ## Create Or Link Literature
 
@@ -115,4 +118,5 @@ After changes:
 - Search for stale placeholders like `PYYYY-NN`, `ProjectName`, and wrong paths when creating real pages.
 - Confirm Dataview queries use `project_id`, not old `project`.
 - Confirm new subproject links use `subprojects: [SPNN]`.
+- Confirm experiment/run notes include `sync_status` and the sync checklist.
 - Report files changed and any follow-up required.

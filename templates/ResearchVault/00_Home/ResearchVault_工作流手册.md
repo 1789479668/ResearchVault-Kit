@@ -143,11 +143,23 @@ figure_path: D:\01_ActiveProjects\P2026-01-PhaseShift\04_figures\draft
 
 ```text
 raw       刚存入，没检查
+working   正在处理
 usable    看过，可用
 bad       不建议用
 final     最终采用
 archived  已归档
 ```
+
+同步状态：
+
+```text
+s_only       只有 S 盘 RawData
+d_working    D 盘已有处理工作区
+needs_sync   D 盘有新结果，尚未同步回 S 盘
+synced       最终结果已同步回 S 盘
+```
+
+每篇实验或处理批次笔记都有“同步检查” checklist。处理结束后先把 `sync_status` 改为 `needs_sync`，完成归档同步后再改为 `synced`。
 
 ## 处理数据
 

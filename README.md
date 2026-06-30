@@ -111,6 +111,19 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\new_experiment_not
 - Apex Dashboard
 - Zotero Integration
 
+## 数据同步策略
+
+这套模板不追求 D/S 两盘实时镜像，而是用实验笔记中的 `status` 和 `sync_status` 维护每批数据的状态。
+
+推荐状态：
+
+```text
+status: raw | working | usable | bad | final | archived
+sync_status: s_only | d_working | needs_sync | synced
+```
+
+每篇实验 / 处理批次笔记都包含“同步检查” checklist。项目主页会自动汇总 `sync_status = "needs_sync"` 的批次，方便定期归档。
+
 ## AI 工作流
 
 安装 Codex skill 后，可以这样使用：
@@ -266,6 +279,19 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\new_experiment_not
 - Tasks
 - Apex Dashboard
 - Zotero Integration
+
+## Data Sync Strategy
+
+This kit does not require the active and archive drives to be perfectly mirrored at all times. Instead, each experiment/run note tracks its own state with `status` and `sync_status`.
+
+Recommended values:
+
+```text
+status: raw | working | usable | bad | final | archived
+sync_status: s_only | d_working | needs_sync | synced
+```
+
+Each experiment/run note includes a sync checklist. Project indexes automatically surface notes with `sync_status = "needs_sync"` so archive work can happen in controlled batches.
 
 ## AI Workflow
 

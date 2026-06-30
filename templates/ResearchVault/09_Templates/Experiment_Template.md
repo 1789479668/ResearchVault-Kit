@@ -6,6 +6,7 @@ project_slug: PYYYY-NN-ProjectName
 subprojects: []
 date: YYYY-MM-DD
 status: raw
+sync_status: s_only
 purpose:
 software:
 raw_path: S:\01_Projects\PYYYY-NN-ProjectName\01_raw_data\YYYYMMDD_ExperimentTopic
@@ -41,6 +42,18 @@ zotero_items: []
 ## 初步结果
 
 - 
+
+## 同步检查
+
+- [ ] RawData 已在 S 盘
+- [ ] D 盘处理脚本已保存
+- [ ] D 盘结果已检查
+- [ ] 关键结果已写入项目 `Results.md`
+- [ ] 重要决策已写入项目 `Decisions.md`
+- [ ] final 图表已同步到 S 盘
+- [ ] final 脚本已同步到 S 盘
+- [ ] `status` 已更新
+- [ ] `sync_status` 已更新
 
 ## 相关文献 / 方法
 

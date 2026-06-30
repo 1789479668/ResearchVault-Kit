@@ -68,6 +68,15 @@ WHERE type = "simulation" AND project_id = "PYYYY-NN"
 SORT date ASC
 ```
 
+## 待同步批次
+
+```dataview
+TABLE date AS "日期", subprojects AS "子项目", status AS "状态", sync_status AS "同步状态", purpose AS "内容", result_path AS "D盘结果"
+FROM "02_Experiments"
+WHERE project_id = "PYYYY-NN" AND sync_status = "needs_sync"
+SORT date DESC
+```
+
 ## 相关文献
 
 ```dataview

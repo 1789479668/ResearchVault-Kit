@@ -18,6 +18,7 @@ Key rules:
 - Use `project_id` as the join key.
 - Use `project_slug` as the folder name.
 - Use `subproject_id` such as `SP01`.
+- Track experiment/run sync with `sync_status`.
 - Do not copy large RawData or Zotero PDFs into Obsidian.
 - Keep root numbered directories unique.
 
@@ -47,3 +48,9 @@ Create literature notes under:
 
 When creating notes, use templates in `09_Templates/` and replace placeholders consistently.
 
+Experiment/run notes should keep the sync checklist and use:
+
+```text
+status: raw | working | usable | bad | final | archived
+sync_status: s_only | d_working | needs_sync | synced
+```
